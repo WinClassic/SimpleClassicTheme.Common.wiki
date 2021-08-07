@@ -14,12 +14,14 @@ To make it easier to quickly fix issues without user feedback. We will still lis
 
 The currently known data collected by error reports sent in debug builds is:
 
-- Current application log
+- Current application log (`latest.log`)
   - OS version
   - SCT and application version
   - Depending on the problem, this might also include information about open windows
 
-- Stack trace (information about where the program crashed)
+- Stack trace 
+  - What issue occured
+  - What code caused the issue
 
 - System Environment
   - OS version (e.g. Microsoft Windows 10.0.22000)
